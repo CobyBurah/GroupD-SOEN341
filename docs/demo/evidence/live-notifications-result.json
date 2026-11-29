@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-29T21:08:02.679Z",
+  "revision": "ec830461dbbce94dd1f8161deaa0f35e7d8bd44e",
+  "environment": "Local production Next.js build connected to team Supabase; notification check only",
+  "browser": "156.0.8078.4",
+  "checks": [
+    {
+      "name": "Unread notifications and mark-all refresh",
+      "status": "PASS",
+      "seconds": 1,
+      "unreadShown": 6
+    }
+  ]
+}

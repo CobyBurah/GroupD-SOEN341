@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "applicationRevision": "ec830461dbbce94dd1f8161deaa0f35e7d8bd44e",
+  "environment": "Local production Next.js build with team Supabase",
+  "browser": "156.0.8078.4",
+  "fixtureRun": "20261129-42ce87",
+  "checks": [
+    {
+      "issue": "demo-dual",
+      "name": "Dual-role account selects seeker and recruiter modes at login",
+      "status": "PASS",
+      "seconds": 2
+    },
+    {
+      "name": "Unread notifications and mark-all refresh",
+      "status": "PASS",
+      "seconds": 1,
+      "unreadShown": 6
+    },
+    {
+      "name": "Favourites available to their owner only; two demo favourites prepared",
+      "status": "PASS",
+      "visibility": [
+        {
+          "role": "owner",
+          "visible": 2
+        },
+        {
+          "role": "recruiter",
+          "visible": 0
+        },
+        {
+          "role": "anonymous",
+          "visible": 0
+        }
+      ]
+    }
+  ],
+  "presentation": "Another laptop, confirmed by Parsa. Local model inference is excluded from this deliverable."
+}

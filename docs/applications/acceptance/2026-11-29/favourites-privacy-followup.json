@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29T21:16:39.396Z",
+  "fixtureRun": "20261129-42ce87",
+  "result": "PASS",
+  "counts": [
+    {
+      "role": "owner",
+      "visible": 2
+    },
+    {
+      "role": "recruiter",
+      "visible": 0
+    },
+    {
+      "role": "anonymous",
+      "visible": 0
+    }
+  ]
+}
