@@ -1,0 +1,60 @@
+{
+  "applicationRevision": "ec830461dbbce94dd1f8161deaa0f35e7d8bd44e",
+  "environment": "Synthetic local Supabase fixture and PGlite database tests",
+  "date": "2026-11-29",
+  "unitTestsPassed": 147,
+  "applicationBrowserTestsPassed": 8,
+  "browserFailures": 0,
+  "build": "npm run build and npm run build:test passed",
+  "mainWorkflows": [
+    {
+      "conclusion": "success",
+      "databaseId": 46306411942,
+      "name": "Lint",
+      "status": "completed",
+      "url": "https://github.com/CobyBurah/GroupD-SOEN341/actions/runs/46306411942"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46306411957,
+      "name": "Build",
+      "status": "completed",
+      "url": "https://github.com/CobyBurah/GroupD-SOEN341/actions/runs/46306411957"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46306412058,
+      "name": "Unit tests",
+      "status": "completed",
+      "url": "https://github.com/CobyBurah/GroupD-SOEN341/actions/runs/46306412058"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46306412014,
+      "name": "Dependency audit",
+      "status": "completed",
+      "url": "https://github.com/CobyBurah/GroupD-SOEN341/actions/runs/46306412014"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46306411982,
+      "name": "Typecheck",
+      "status": "completed",
+      "url": "https://github.com/CobyBurah/GroupD-SOEN341/actions/runs/46306411982"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46306411991,
+      "name": "CodeQL",
+      "status": "completed",
+      "url": "https://github.com/CobyBurah/GroupD-SOEN341/actions/runs/46306411991"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 46306411944,
+      "name": "E2E tests",
+      "status": "completed",
+      "url": "https://github.com/CobyBurah/GroupD-SOEN341/actions/runs/46306411944"
+    }
+  ]
+}
