@@ -6,7 +6,7 @@
 
 **Prepared by** Parsa Morshedlou with Codex assistance
 
-**Status snapshot** November 22, 2026, main at `ce9a5b1`
+**Status snapshot** November 29, 2026, main at `8ec6697`
 
 ## Goals and responsibilities
 
@@ -18,19 +18,19 @@
 | Fix and verify discovered defects | Sabrina #195-197 for deadlines, Nour #198-199 for search, Parsa #200 for the app icon. Coby owns Auth protection #194. |
 | Review and prepare submission | Coby #193 for review enforcement, Eldar #202/#203/#204 for organization, QA cleanup and final report, Sabrina #205 for minutes, Parsa #201/#206 for this plan and demo preparation. Each member owns their contribution and AI PDF in #214-219. |
 
-All 54 Sprint 4 issues were verified in the milestone and project board on November 22. Each has Priority, Size, Start date and Target date. The table copies those existing board values. Parsa’s active items are In progress. A closed issue records GitHub’s observed state. Later product or policy changes may require its acceptance checks to run again. [Project board](https://github.com/users/CobyBurah/projects/2)
+All 56 Sprint 4 issues were verified in the milestone and project board on November 29. Each has Priority, Size, Start date and Target date. The table copies those existing board values. Parsa’s icon and application verification are Done; planning, demo preparation and personal records remain In progress at this snapshot. A closed issue records GitHub’s observed state. Later product or policy changes may require its acceptance checks to run again. [Project board](https://github.com/users/CobyBurah/projects/2)
 
 ## Sequence and dependencies
 
-1. Review the icon and planning changes, finish the deadline and search fixes, and complete review/security settings by November 28.
-2. Run each feature area's final checks on a recorded main revision by December 3. Application verification #209 requires team Supabase access for the live steps. Parsa requested that live execution be deferred in this session.
+1. The icon and planning changes merged as PRs #243/#244 on November 22. Deadline and search fixes are on main; Nour’s hyphenated-search fix #252 merged as PR #257 on November 29. Follow the current review guide for every new PR.
+2. Run each feature area's final checks on a recorded main revision by December 3. Application verification #209 passed all six live scenarios on November 29 against the team Supabase project and recorded main revision. Evidence is in [PR #258](https://github.com/CobyBurah/GroupD-SOEN341/pull/258), approved and merged by Noah on November 29; #209 is closed.
 3. Coordinate QA cleanup #203 with the demo dataset in #206. Use identified disposable fixtures and preserve the demo accounts. Eldar owns the shared-project cleanup.
 4. Rehearse the complete demo by December 5. Both AI features need a running Ollama model on the presentation machine. Each teammate supplies their own explanation of their contribution and AI decisions.
 5. Update the one-page report, all six contribution logs and personal AI PDFs before December 7.
 
 ## Issues and board schedule
 
-Priority and Size are the board’s existing relative estimates. Start and Target are planned dates, including dates on already completed items. The icon and workplan targets were November 21 and remain outstanding at this snapshot.
+Priority and Size are the board’s existing relative estimates. Start and Target are planned dates, including dates on already completed items. The icon is complete; planning documents are merged. The first-meeting minutes remain with Sabrina in #205, outside Parsa’s requested scope. Historical target dates are preserved.
 
 | Issue | Work | Owner | GitHub state | Priority / Size | Start | Target |
 |---|---|---|---|---|---|---|
@@ -61,33 +61,35 @@ Priority and Size are the board’s existing relative estimates. Start and Targe
 | [#190](https://github.com/CobyBurah/GroupD-SOEN341/issues/190) | Static analysis: add CodeQL and dependency audit to CI | Noah | Closed | P0 / M | 2026-11-19 | 2026-11-23 |
 | [#191](https://github.com/CobyBurah/GroupD-SOEN341/issues/191) | Static analysis: document and fix CodeQL findings | Noah | Closed | P1 / M | 2026-11-24 | 2026-12-02 |
 | [#192](https://github.com/CobyBurah/GroupD-SOEN341/issues/192) | Repository: remove unused AI-assistant instruction files | Noah | Closed | P2 / XS | 2026-11-19 | 2026-11-20 |
-| [#193](https://github.com/CobyBurah/GroupD-SOEN341/issues/193) | Process: require code review on main (branch protection, templates) | Coby | Open | P1 / S | 2026-11-19 | 2026-11-24 |
-| [#194](https://github.com/CobyBurah/GroupD-SOEN341/issues/194) | Security: enable leaked password protection in Supabase Auth | Coby | Open | P2 / XS | 2026-11-20 | 2026-11-21 |
-| [#195](https://github.com/CobyBurah/GroupD-SOEN341/issues/195) | Bug: job seekers can apply after the application deadline | Sabrina | Open | P0 / M | 2026-11-18 | 2026-11-22 |
-| [#196](https://github.com/CobyBurah/GroupD-SOEN341/issues/196) | AT-BUG-DEADLINE-01: Past deadlines are rejected on publish and edit | Sabrina | Open | P0 / XS | 2026-11-21 | 2026-11-22 |
-| [#197](https://github.com/CobyBurah/GroupD-SOEN341/issues/197) | AT-BUG-DEADLINE-02: Expired postings leave listings and refuse applications | Sabrina | Open | P0 / XS | 2026-11-21 | 2026-11-22 |
-| [#198](https://github.com/CobyBurah/GroupD-SOEN341/issues/198) | Bug: job search fails with surrounding spaces and treats % _ \ as wildcards | Nour | Open | P1 / S | 2026-11-21 | 2026-11-24 |
-| [#199](https://github.com/CobyBurah/GroupD-SOEN341/issues/199) | AT-BUG-SEARCH-01: Search ignores surrounding spaces and matches % literally | Nour | Open | P1 / XS | 2026-11-23 | 2026-11-24 |
-| [#200](https://github.com/CobyBurah/GroupD-SOEN341/issues/200) | Enhancement: add an app icon (favicon returns 404) | Parsa | Open | P2 / XS | 2026-11-20 | 2026-11-21 |
+| [#193](https://github.com/CobyBurah/GroupD-SOEN341/issues/193) | Process: require code review on main (branch protection, templates) | Coby | Closed | P1 / S | 2026-11-19 | 2026-11-24 |
+| [#194](https://github.com/CobyBurah/GroupD-SOEN341/issues/194) | Security: enable leaked password protection in Supabase Auth | Coby | Closed | P2 / XS | 2026-11-20 | 2026-11-21 |
+| [#195](https://github.com/CobyBurah/GroupD-SOEN341/issues/195) | Bug: job seekers can apply after the application deadline | Sabrina | Closed | P0 / M | 2026-11-18 | 2026-11-22 |
+| [#196](https://github.com/CobyBurah/GroupD-SOEN341/issues/196) | AT-BUG-DEADLINE-01: Past deadlines are rejected on publish and edit | Sabrina | Closed | P0 / XS | 2026-11-21 | 2026-11-22 |
+| [#197](https://github.com/CobyBurah/GroupD-SOEN341/issues/197) | AT-BUG-DEADLINE-02: Expired postings leave listings and refuse applications | Sabrina | Closed | P0 / XS | 2026-11-21 | 2026-11-22 |
+| [#198](https://github.com/CobyBurah/GroupD-SOEN341/issues/198) | Bug: job search fails with surrounding spaces and treats % _ \ as wildcards | Nour | Closed | P1 / S | 2026-11-21 | 2026-11-24 |
+| [#199](https://github.com/CobyBurah/GroupD-SOEN341/issues/199) | AT-BUG-SEARCH-01: Search ignores surrounding spaces and matches % literally | Nour | Closed | P1 / XS | 2026-11-23 | 2026-11-24 |
+| [#200](https://github.com/CobyBurah/GroupD-SOEN341/issues/200) | Enhancement: add an app icon (favicon returns 404) | Parsa | Closed | P2 / XS | 2026-11-20 | 2026-11-21 |
 | [#201](https://github.com/CobyBurah/GroupD-SOEN341/issues/201) | Sprint 4 workplan and user stories | Parsa | Open | P1 / S | 2026-11-17 | 2026-11-21 |
 | [#202](https://github.com/CobyBurah/GroupD-SOEN341/issues/202) | Repository: reorganize structure and add a docs index | Eldar | Closed | P1 / S | 2026-11-22 | 2026-11-26 |
 | [#203](https://github.com/CobyBurah/GroupD-SOEN341/issues/203) | Clean QA and test data from Supabase before the demo | Eldar | Open | P1 / XS | 2026-12-01 | 2026-12-03 |
 | [#204](https://github.com/CobyBurah/GroupD-SOEN341/issues/204) | Sprint 4 summary report | Eldar | Open | P0 / M | 2026-12-02 | 2026-12-06 |
 | [#205](https://github.com/CobyBurah/GroupD-SOEN341/issues/205) | Sprint 4 meeting minutes | Sabrina | Open | P1 / S | 2026-11-17 | 2026-12-06 |
 | [#206](https://github.com/CobyBurah/GroupD-SOEN341/issues/206) | Prepare the Sprint 4 demo | Parsa | Open | P1 / S | 2026-12-04 | 2026-12-07 |
-| [#207](https://github.com/CobyBurah/GroupD-SOEN341/issues/207) | Sprint 4 verification: Feature 1 - authentication, profiles and resumes | Coby | Open | P0 / S | 2026-11-28 | 2026-12-04 |
+| [#207](https://github.com/CobyBurah/GroupD-SOEN341/issues/207) | Sprint 4 verification: Feature 1 - authentication, profiles and resumes | Coby | Closed | P0 / S | 2026-11-28 | 2026-12-04 |
 | [#208](https://github.com/CobyBurah/GroupD-SOEN341/issues/208) | Sprint 4 verification: Feature 2 - job search and listings | Nour | Open | P0 / S | 2026-11-28 | 2026-12-04 |
-| [#209](https://github.com/CobyBurah/GroupD-SOEN341/issues/209) | Sprint 4 verification: Feature 3 - application submission and tracking | Parsa | Open | P0 / S | 2026-11-28 | 2026-12-04 |
-| [#210](https://github.com/CobyBurah/GroupD-SOEN341/issues/210) | Sprint 4 verification: Feature 4 - recruiter dashboard and posting management | Sabrina | Open | P0 / S | 2026-11-28 | 2026-12-04 |
+| [#209](https://github.com/CobyBurah/GroupD-SOEN341/issues/209) | Sprint 4 verification: Feature 3 - application submission and tracking | Parsa | Closed | P0 / S | 2026-11-28 | 2026-12-04 |
+| [#210](https://github.com/CobyBurah/GroupD-SOEN341/issues/210) | Sprint 4 verification: Feature 4 - recruiter dashboard and posting management | Sabrina | Closed | P0 / S | 2026-11-28 | 2026-12-04 |
 | [#211](https://github.com/CobyBurah/GroupD-SOEN341/issues/211) | Sprint 4 verification: Feature 5 - notifications and reminders | Eldar | Closed | P0 / S | 2026-11-28 | 2026-12-04 |
 | [#212](https://github.com/CobyBurah/GroupD-SOEN341/issues/212) | Sprint 4 verification: Feature 5 - analytics dashboard | Nour | Open | P0 / S | 2026-11-28 | 2026-12-04 |
 | [#213](https://github.com/CobyBurah/GroupD-SOEN341/issues/213) | Sprint 4 verification: Feature 6 - AI-enhanced features | Noah | Closed | P0 / S | 2026-11-28 | 2026-12-04 |
 | [#214](https://github.com/CobyBurah/GroupD-SOEN341/issues/214) | Sprint 4 contribution log and AI log PDF: Noah | Noah | Closed | P0 / S | 2026-11-30 | 2026-12-06 |
-| [#215](https://github.com/CobyBurah/GroupD-SOEN341/issues/215) | Sprint 4 contribution log and AI log PDF: Coby | Coby | Open | P0 / S | 2026-11-30 | 2026-12-06 |
+| [#215](https://github.com/CobyBurah/GroupD-SOEN341/issues/215) | Sprint 4 contribution log and AI log PDF: Coby | Coby | Closed | P0 / S | 2026-11-30 | 2026-12-06 |
 | [#216](https://github.com/CobyBurah/GroupD-SOEN341/issues/216) | Sprint 4 contribution log and AI log PDF: Nour | Nour | Open | P0 / S | 2026-11-30 | 2026-12-06 |
 | [#217](https://github.com/CobyBurah/GroupD-SOEN341/issues/217) | Sprint 4 contribution log and AI log PDF: Eldar | Eldar | Open | P0 / S | 2026-11-30 | 2026-12-06 |
 | [#218](https://github.com/CobyBurah/GroupD-SOEN341/issues/218) | Sprint 4 contribution log and AI log PDF: Parsa | Parsa | Open | P0 / S | 2026-11-30 | 2026-12-06 |
 | [#219](https://github.com/CobyBurah/GroupD-SOEN341/issues/219) | Sprint 4 contribution log and AI log PDF: Sabrina | Sabrina | Open | P0 / S | 2026-11-30 | 2026-12-06 |
+| [#249](https://github.com/CobyBurah/GroupD-SOEN341/issues/249) | Docs: link static-analysis fixes and update README for Sprint 4 | Noah | Closed | P1 / S | 2026-11-29 | 2026-11-29 |
+| [#252](https://github.com/CobyBurah/GroupD-SOEN341/issues/252) | Bug: Job search does not recognize hyphenated employment types | Nour | Closed | P1 / S | 2026-11-29 | 2026-11-30 |
 
 ## Branches and review
 
