@@ -112,7 +112,7 @@ export async function getJobs(keyword = '', location = '', categories: string[] 
     ].map(([column, pattern]) => column + '.' + operator + '.' + pattern)
     const labelSearch = term.toLowerCase()
     const matchingEmploymentTypes = Object.entries(EMPLOYMENT_TYPES)
-      .filter(([, label]) => label.toLowerCase().includes(labelSearch))
+      .filter(([, label]) => label.toLowerCase().includes(labelSearch) || label.toLowerCase().includes(labelSearch.replaceAll('-', ' ')))
       .map(([value]) => value)
     // Keep "on site" and "onsite" as aliases for the visible "On-site" label.
     const workplaceAlias = labelSearch.replaceAll(' ', '').replaceAll('-', '')
