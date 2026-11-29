@@ -11,6 +11,8 @@ Start with the [project README](../README.md) for setup, environment variables, 
 | Notifications and reminders | [Overview](notifications/README.md), [acceptance scenarios](notifications/acceptance-tests.md), [unread inbox](notifications/unread-inbox.md) | [Sprint 4 live results](notifications/acceptance/2026-11-22/README.md), [earlier local verification](notifications/verification.md), [screenshots](notifications/evidence/) |
 | AI resume feedback | [Use cases](resume-feedback/use-cases.md), [acceptance scenarios](resume-feedback/acceptance-tests.md), [validation plan](ai-validation/resume-feedback.md) | [Sprint 4 live AI results](ai-validation/sprint4-acceptance-results.md) |
 | AI job matching | [Use cases](job-matching/use-cases.md), [acceptance scenarios](job-matching/acceptance-tests.md), [validation plan](ai-validation/job-matching.md) | [Sprint 4 live AI results](ai-validation/sprint4-acceptance-results.md) |
+| Job search and listings | [Acceptance scenarios (#208)](https://github.com/CobyBurah/GroupD-SOEN341/issues/208) | [Sprint 4 live results](job-search/acceptance.md) |
+| Analytics dashboard | [Acceptance scenarios (#212)](https://github.com/CobyBurah/GroupD-SOEN341/issues/212) | [Sprint 4 live results](analytics/acceptance.md) |
 
 An acceptance specification describes expected behavior. A result record must identify the revision, environment, actual outcomes and evidence; distinguish real Supabase execution from synthetic fixtures. Earlier records may describe an older implementation.
 
