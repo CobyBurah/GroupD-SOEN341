@@ -18,7 +18,9 @@ All workflows run on pull requests to `main` and on pushes to `main`, use Node.j
 
 ## Branch protection
 
-The team review policy calls for a pull request with one approving review from another team member, resolved conversations, and these passing checks: ESLint, TypeScript, node:test + PGlite, Next.js production build, Playwright (Chromium), npm audit, CodeQL (javascript-typescript), PR is linked, labelled and described. Earlier setup used `scripts/github/sprint4-github.mjs protect`, but that script is not tracked here. See [GitHub maintenance](../../scripts/github/README.md). Verify the actual protection settings before relying on this policy description.
+`main` is protected. Checked on 2026-11-29 through the GitHub API (`GET /repos/CobyBurah/GroupD-SOEN341/branches/main`), these checks are required for everyone before a pull request can merge: ESLint, TypeScript, node:test + PGlite, Next.js production build, Playwright (Chromium), npm audit (production dependencies), Analyze (javascript-typescript), and PR is linked, labelled and described.
+
+The team review policy also calls for one approving review from a teammate other than the author and resolved conversations ([code review](code-review.md)). That part is not yet enforced by the branch settings, so it depends on the team following the policy; the repository owner can enforce it in Settings > Branches > `main` > "Require a pull request before merging" > "Require approvals: 1". Earlier setup used `scripts/github/sprint4-github.mjs protect`, but that script is not tracked here. See [GitHub maintenance](../../scripts/github/README.md).
 
 ## Running the same checks locally
 
