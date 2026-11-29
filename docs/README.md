@@ -22,6 +22,7 @@ An acceptance specification describes expected behavior. A result record must id
 - [Repository organization verification](quality/repository-organization.md)
 - [Supporting scripts](../scripts/README.md), [SQL seed and QA preview](../scripts/sql/README.md), [GitHub maintenance](../scripts/github/README.md)
 - [Meeting minutes](../Meeting_Minutes/)
+- [Sprint 4 demo script and rehearsal evidence](demo/sprint4.md)
 - [Sprint deliverables](../Sprint%20Deliverables/): workplans, reports and contribution logs
 - [AI usage logs](../AI_Log/)
 - [GitHub issues](https://github.com/CobyBurah/GroupD-SOEN341/issues) and [pull requests](https://github.com/CobyBurah/GroupD-SOEN341/pulls)
