@@ -296,6 +296,8 @@ test('type keywords search visible labels while literal underscores do not match
     assert.equal((await getJobs('_', 'RegressionCity')).total, 0)
     assert.deepEqual((await getJobs('full time', 'RegressionCity')).jobs.map(job => job.id), ['type-full'])
     assert.deepEqual((await getJobs('part time', 'RegressionCity')).jobs.map(job => job.id), ['type-part'])
+    assert.deepEqual((await getJobs('full-time', 'RegressionCity')).jobs.map(job => job.id), ['type-full'])
+    assert.deepEqual((await getJobs('Part-Time', 'RegressionCity')).jobs.map(job => job.id), ['type-part'])
   })
 })
 

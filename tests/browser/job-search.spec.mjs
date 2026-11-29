@@ -84,7 +84,7 @@ test('ordinary field searches, employment names and workplace variants still wor
   await page.goto(base + '/jobs')
   for (const [keyword, expected] of [
     ['backend', 'Backend Engineer'], ['Northstar', 'Backend Engineer'], ['Design', 'Designer'],
-    ['Toronto', 'Analyst'], ['  full   time  ', 'Backend Engineer'], ['part time', 'Designer'],
+    ['Toronto', 'Analyst'], ['  full   time  ', 'Backend Engineer'], ['part time', 'Designer'], ['full-time', 'Backend Engineer'], ['part-time', 'Designer'],
     ['REMOTE', 'Backend Engineer'], ['Hybrid', 'Analyst'], ['On-site', 'Designer'], ['on   site', 'Designer'],
   ]) await search(page, keyword, [expected])
   await search(page, 'time', ['Designer', 'Backend Engineer'])
