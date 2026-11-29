@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "applicationRevision": "ec83046",
+  "environment": "Synthetic local Supabase fixture",
+  "passed": [
+    "Five statuses and filters",
+    "Chronological status history visible",
+    "Two favourites",
+    "Five unread alerts and mark-all",
+    "Recruiter dashboard"
+  ],
+  "jobs": 7
+}
