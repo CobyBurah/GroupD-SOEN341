@@ -1,0 +1,10 @@
+
+Running 5 tests using 1 worker
+
+  ✓  1 tests/browser/password-reset.spec.mjs:6:1 › user requests a reset link, follows it and sets a new password (588ms)
+  ✓  2 tests/browser/password-reset.spec.mjs:37:1 › default Supabase reset email returns through /auth/callback in the same browser (248ms)
+  ✓  3 tests/browser/password-reset.spec.mjs:52:1 › email links never redirect off-site (73ms)
+  ✓  4 tests/browser/resumes.spec.mjs:25:1 › job seeker uploads several resumes at once, renames and deletes them (856ms)
+  ✓  5 tests/browser/resumes.spec.mjs:95:1 › recruiters cannot manage resumes (172ms)
+
+  5 passed (2.9s)

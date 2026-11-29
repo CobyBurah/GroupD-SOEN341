@@ -6,6 +6,7 @@ Start with the [project README](../README.md) for setup, environment variables, 
 
 | Area | Guides and specifications | Results and evidence |
 |---|---|---|
+| Authentication, profiles and resumes | Acceptance scenarios in issues [#85](https://github.com/CobyBurah/GroupD-SOEN341/issues/85)–[#95](https://github.com/CobyBurah/GroupD-SOEN341/issues/95) | [Sprint 4 live results](auth-profiles-resumes/acceptance/2026-11-29/README.md) |
 | Recruiter postings and applications | [Overview](recruiter/README.md), [archive acceptance](recruiter/archive-acceptance-tests.md), [submitted resume versions](recruiter/submitted-resume-versions.md) | [Sprint 2 acceptance drafts](recruiter/acceptance-tests-draft.md) and [task drafts](recruiter/tasks-draft.md) are historical planning, not proof of execution |
 | Notifications and reminders | [Overview](notifications/README.md), [acceptance scenarios](notifications/acceptance-tests.md), [unread inbox](notifications/unread-inbox.md) | [Sprint 4 live results](notifications/acceptance/2026-11-22/README.md), [earlier local verification](notifications/verification.md), [screenshots](notifications/evidence/) |
 | AI resume feedback | [Use cases](resume-feedback/use-cases.md), [acceptance scenarios](resume-feedback/acceptance-tests.md), [validation plan](ai-validation/resume-feedback.md) | [Sprint 4 live AI results](ai-validation/sprint4-acceptance-results.md) |

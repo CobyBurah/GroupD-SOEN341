@@ -1,0 +1,64 @@
+
+> careerconnect@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env.local
+⚠ Warning: Next.js ignored package-lock.json in /Users/coby because it is outside the current Git repository (/Users/coby/GroupD-SOEN341).
+ To use this directory, set `turbopack.root` in your Next.js config.
+
+✓ Running next.config.ts took 11ms
+- Experiments (use with caution):
+  · serverActions
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 353ms
+  Running TypeScript ...
+  Finished TypeScript in 577ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/25) ...
+  Generating static pages using 9 workers (6/25) 
+  Generating static pages using 9 workers (12/25) 
+  Generating static pages using 9 workers (18/25) 
+✓ Generating static pages using 9 workers (25/25) in 108ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /api/job-matches
+├ ƒ /api/locations
+├ ƒ /api/notifications
+├ ƒ /api/resumes/[id]/feedback
+├ ƒ /applications
+├ ƒ /applications/[id]/resume
+├ ƒ /auth/callback
+├ ƒ /auth/confirm
+├ ƒ /dashboard
+├ ƒ /error
+├ ƒ /favourites
+├ ƒ /forgot-password
+├ ○ /icon.svg
+├ ƒ /job-matches
+├ ƒ /jobs
+├ ƒ /jobs/[id]
+├ ƒ /jobs/[id]/apply
+├ ƒ /login
+├ ƒ /notifications
+├ ƒ /profile
+├ ƒ /recruiter
+├ ƒ /recruiter/jobs/[id]/applications
+├ ƒ /recruiter/jobs/[id]/delete
+├ ƒ /recruiter/jobs/[id]/edit
+├ ƒ /recruiter/jobs/new
+├ ƒ /reset-password
+├ ƒ /resumes
+├ ƒ /resumes/[id]/view
+└ ƒ /signup
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
