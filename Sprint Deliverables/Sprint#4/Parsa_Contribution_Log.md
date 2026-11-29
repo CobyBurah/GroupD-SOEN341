@@ -28,7 +28,7 @@
 |---|---|---|
 | [#200](https://github.com/CobyBurah/GroupD-SOEN341/issues/200) | Browser icon | Closed; PR #243 merged and board Done. |
 | [#201](https://github.com/CobyBurah/GroupD-SOEN341/issues/201) | Workplan and user stories | Planning documents merged in #244; all 56 issue records checked. This PR refreshes the snapshot. Meeting minutes remain with Sabrina's #205 and outside Parsa's requested scope. No submitted approval is recorded for #244. |
-| [#206](https://github.com/CobyBurah/GroupD-SOEN341/issues/206) | Demonstration preparation | Materials and accounts prepared in #259; teammate review and each member's final rehearsal on the other laptop remain pending. |
+| [#206](https://github.com/CobyBurah/GroupD-SOEN341/issues/206) | Demonstration preparation | Materials and accounts prepared in #259; approved and merged by Noah on November 29; each member's final rehearsal on the other laptop remains pending. |
 | [#209](https://github.com/CobyBurah/GroupD-SOEN341/issues/209) | Feature 3 acceptance | Closed and board Done after Noah approved and merged #258. Re-run affected checks after relevant application changes. |
 | [#218](https://github.com/CobyBurah/GroupD-SOEN341/issues/218) | Personal contribution and AI report PDF | Delivered in this PR; teammate review and merge pending at publication. |
 
@@ -39,8 +39,8 @@
 | [#243](https://github.com/CobyBurah/GroupD-SOEN341/pull/243) | Browser icon | Merged by Noah on Nov 22; no submitted approval record. |
 | [#244](https://github.com/CobyBurah/GroupD-SOEN341/pull/244) | Sprint planning documents | Merged by Noah on Nov 22; no submitted approval record. |
 | [#258](https://github.com/CobyBurah/GroupD-SOEN341/pull/258) | Live application acceptance evidence | Approved by Noah at 21:10:00 UTC and merged at 21:10:09 UTC on Nov 29. All triggered CI checks passed before merge. |
-| [#259](https://github.com/CobyBurah/GroupD-SOEN341/pull/259) | Demo guide, fixture and evidence | Review requested from Noah; open at this record's publication. |
-| `docs/parsa-sprint4-logs` (this PR) | Personal records, workplan snapshot and privacy follow-up | Review to be requested from a teammate before merge. |
+| [#259](https://github.com/CobyBurah/GroupD-SOEN341/pull/259) | Demo guide, fixture and evidence | Approved and merged by Noah on Nov 29. The CodeQL finding on the fictional PDF upload was reviewed and dismissed; see the static-analysis record. |
+| `docs/parsa-sprint4-logs` (this PR) | Personal records, workplan snapshot and privacy follow-up | Teammate review requested before merge. |
 
 ## Pull requests reviewed
 

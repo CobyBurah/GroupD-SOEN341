@@ -119,7 +119,7 @@ November 29, 2026; local preparation began November 22
 
 **Decision:**
 
-- Publish the live evidence in PR #258 (approved and merged by Noah on November 29) and demo materials in PR #259. Keep real Supabase results distinct from synthetic UI tests. Record remaining machine-specific and team-rehearsal work explicitly.
+- Publish the live evidence in PR #258 (approved and merged by Noah on November 29) and demo materials in PR #259 (also approved and merged by Noah). Keep real Supabase results distinct from synthetic UI tests. Record the remaining team rehearsal explicitly.
 
 **Reflection / review notes:**
 
