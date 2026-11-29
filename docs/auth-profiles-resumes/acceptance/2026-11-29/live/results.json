@@ -1,0 +1,142 @@
+{
+  "revision": "36e848436edee8512f8e58377965054bbe9c48c0",
+  "environment": "qgmkgmzchregytvtkdum.supabase.co",
+  "results": [
+    {
+      "id": "#87",
+      "name": "AT-US01-01 register a new job seeker",
+      "status": "PASS",
+      "details": "Signup through /signup redirected to / (signed in immediately; \"Confirm email\" is off on the project, so no confirmation email is sent). Profile row 1fb3ef3e-82d7-4871-8772-5ad92e9023e5: full_name=\"QA-S4-207 Seeker A\", role=job_seeker. Logged out and back in with the same credentials -> /dashboard. Protected seeker pages reached: {\"/dashboard\":\"/dashboard\",\"/profile\":\"/profile\",\"/resumes\":\"/resumes\",\"/applications\":\"/applications\"}.",
+      "time": "2026-11-29T18:21:35.941Z"
+    },
+    {
+      "id": "#88",
+      "name": "AT-US01-02 reject invalid and duplicate registration",
+      "status": "PASS",
+      "details": "blank name: stayed on /signup, \"Enter your full name.\" visible=true, account created=false, auth cookies=0 | malformed email: stayed on /signup, \"Enter a valid email address.\" visible=true, account created=false, auth cookies=0 | seven-character password: stayed on /signup, \"Password must be at least 8 characters.\" visible=true, account created=false, auth cookies=0 | mismatched confirmation: stayed on /signup, \"Passwords do not match.\" visible=true, account created=false, auth cookies=0 | client constraints: {\"nameRequired\":true,\"emailType\":\"email\",\"pwMin\":8} | duplicate of #87 email: stayed on /signup, response \"User already registered\"; original password still signs in (same user id 1fb3ef3e-82d7-4871-8772-5ad92e9023e5); duplicate password signs in=false; profile name still \"QA-S4-207 Seeker A\", role job_seeker",
+      "time": "2026-11-29T18:21:46.029Z"
+    },
+    {
+      "id": "#89",
+      "name": "AT-US02-01 accept valid and reject invalid credentials",
+      "status": "PASS",
+      "details": "valid credentials -> /dashboard, session cookie set=true, /profile shows \"QA-S4-207 Seeker A\" | wrong password: -> /error (\"Sorry, something went wrong\"), auth cookies=0, /profile -> /login | unknown email: -> /error (\"Sorry, something went wrong\"), auth cookies=0, /profile -> /login",
+      "time": "2026-11-29T18:21:49.700Z"
+    },
+    {
+      "id": "#90",
+      "name": "AT-US02-02 logout removes access to protected pages",
+      "status": "PASS",
+      "details": "signed in: /profile -> /profile, /applications -> /applications | after Log out -> /login, auth cookies=0 | /profile: navigate -> /login, reload -> /login, seeker name in page=false | /applications: navigate -> /login, reload -> /login, seeker name in page=false | browser Back (+reload each step): /login, reload:/login, /login, reload:/login, /applications, reload:/login, /login, reload:/login | fresh signed-out context: /recruiter -> /login",
+      "time": "2026-11-29T18:21:57.377Z"
+    },
+    {
+      "id": "#91",
+      "name": "AT-US03-01 save profile and persist across sessions",
+      "status": "PASS",
+      "details": "saved the four values from the issue: \"Profile updated.\" | after reload: all four values shown | after logout/login: all four values shown | database row: {\"full_name\":\"Acceptance Seeker A\",\"headline\":\"QA Analyst\",\"location\":\"Montreal\",\"bio\":\"Sprint 2 acceptance profile\"} | Resume names and sizes on /profile are checked after #93.",
+      "time": "2026-11-29T18:22:52.476Z"
+    },
+    {
+      "id": "#92",
+      "name": "AT-US03-02 reject invalid profile values and protect another profile",
+      "status": "PASS",
+      "details": "UI blank name: \"Enter your full name.\" shown=true; DB unchanged=true | client maxlength {\"headline\":120,\"location\":100,\"bio\":2000}; typing 121 chars into Headline keeps 120 | server action with maxlength removed (121/101/2001): errors shown [true,true,true]; DB unchanged=true | REST as A headline=121 chars: rejected (23514) | REST as A location=101 chars: rejected (23514) | REST as A bio=2001 chars: rejected (23514) | REST as A full_name=\"\": accepted [{\"full_name\":\"\"}] (no DB constraint on blank name; UI/server action rejects it) | REST as B update A's profile: 0 rows changed; delete A's profile: 0 rows deleted | A signs back in: profile shows original values=true",
+      "time": "2026-11-29T18:22:58.609Z"
+    },
+    {
+      "id": "#93",
+      "name": "AT-US04-01 upload and view multiple supported resumes",
+      "status": "PASS",
+      "details": "upload 2 PDFs + 1 DOCX: \"Uploaded 3 resumes.\" shown=true | qa-s4-207-second.pdf: listed=true, row \"qa-s4-207-second.pdf 753 B 2026-11-29 Resume name .pdf The .\", DB size 753 = file 753: true, download 200 content matches source=true | qa-s4-207-third.pdf: listed=true, row \"qa-s4-207-third.pdf 753 B 2026-11-29 Resume name .pdf The .p\", DB size 753 = file 753: true, download 200 content matches source=true | qa-s4-207-resume.docx: listed=true, row \"qa-s4-207-resume.docx 1.1 KB 2026-11-29 Resume name .docx Th\", DB size 1127 = file 1127: true, download 200 content matches source=true | after reload all listed=true; /profile lists [\"qa-s4-207-resume.docx — 1.1 KB\",\"qa-s4-207-third.pdf — 753 B\",\"qa-s4-207-second.pdf — 753 B\"]",
+      "time": "2026-11-29T18:23:50.643Z"
+    },
+    {
+      "id": "#91",
+      "name": "AT-US03-01 resume names and sizes on /profile",
+      "status": "PASS",
+      "details": "/profile shows: [\"qa-s4-207-resume.docx — 1.1 KB\",\"qa-s4-207-third.pdf — 753 B\",\"qa-s4-207-second.pdf — 753 B\"]",
+      "time": "2026-11-29T18:23:50.643Z"
+    },
+    {
+      "id": "#94",
+      "name": "AT-US04-02 replace, rename and delete an owned resume",
+      "status": "PASS",
+      "details": "uploaded original.pdf as record fea126e2-10b8-4f3b-a7a5-e36d67e54272, content matches=true | rename to \"QA Resume\": after reload listed as \"QA Resume.pdf\"=true | replace with replacement.pdf: \"Resume replaced.\" shown=true; same record id=true; name now \"qa-s4-207-replacement.pdf\", size 754 -> 844 (file 844), updated_at changed=true, storage path changed=true; download serves replacement content=true (differs from original=true) | old storage object still downloadable=false | delete dialog: \"Delete this resume from your list? Submitted applications keep their saved version.\" -> Cancel | after Cancel: still listed=true, record exists=true | after confirmed delete + reload: gone from /resumes=true, from /profile=true, record deleted=true, stored file removed=true",
+      "time": "2026-11-29T18:24:10.883Z"
+    },
+    {
+      "id": "#95",
+      "name": "AT-US04-03 reject invalid uploads and unauthorized resume access",
+      "status": "PASS",
+      "details": "upload notes.txt: error \"qa-s4-207-notes.txt: Unsupported file type. Upload a .pdf or .docx file.\", records 3 -> 3, listed=false | upload empty.pdf: error \"qa-s4-207-empty.pdf: The file is empty.\", records 3 -> 3, listed=false | upload fake.pdf: error \"qa-s4-207-fake.pdf: This does not look like a valid .pdf file.\", records 3 -> 3, listed=false | upload big.pdf: error \"The file is too large. Maximum size is 5 MB.\", records 3 -> 3, listed=false | seeker B vs A's private resume 3f40612e-829c-4bda-b183-66115380dafd: /resumes/{id}/view -> 404; REST read 0 rows; rename 0 rows; delete 0 rows; storage download denied; signed URL denied; overwrite (replace) denied; storage remove removed 0 objects; A's file unchanged=true, name unchanged=true | recruiter-2 on /resumes: \"Only job seekers can manage resumes.\" shown=true, upload control present=false; REST insert resume row rejected (42501); storage upload to own folder allowed (object removed again); read A's private resume 0 rows | posting owner recruiter-1 (job 52c90bf4-3689-48c5-b650-931d50c1059e, application 09f95a2c-747b-4f74-834f-746724fb1183): submitted resume download 200 content matches what A submitted=true; A's personal resume records via /resumes/{id}/view: submitted one 404, unsubmitted 404; storage download of unsubmitted resume denied; REST read of A's resume rows 0. Non-owner recruiter-2: /applications/{id}/resume -> 404, storage download of submitted copy denied",
+      "time": "2026-11-29T18:25:20.820Z"
+    },
+    {
+      "id": "#86",
+      "name": "AT-AUTH-RESET-02 part 1: validation, no session, tampered links, external next",
+      "status": "PASS",
+      "details": "malformed email on /forgot-password: \"Enter a valid email address.\" shown=true (no email requested) | /reset-password without a session: heading \"Reset link expired\", password form present=false | tampered recovery code: -> /forgot-password?error=expired, \"That reset link is invalid or has expired.\" shown=true, password form=false | tampered recovery token hash: -> /forgot-password?error=expired, \"That reset link is invalid or has expired.\" shown=true, password form=false | /auth/callback with next=https://evil.example/steal: -> /error | /auth/confirm with next=https://evil.example/steal: -> /forgot-password?error=expired | /auth/callback with next=//evil.example/steal: -> /error | /auth/confirm with next=//evil.example/steal: -> /forgot-password?error=expired | /auth/callback with next=/\\evil.example: -> /error | /auth/confirm with next=/\\evil.example: -> /forgot-password?error=expired | /auth/callback with next=https:evil.example: -> /error | /auth/confirm with next=https:evil.example: -> /forgot-password?error=expired",
+      "time": "2026-11-29T18:25:51.906Z"
+    },
+    {
+      "id": "#85",
+      "name": "AT-AUTH-RESET-01 reset a password using the actual recovery email",
+      "status": "PASS",
+      "details": "redirect chain: qgmkgmzchregytvtkdum.supabase.co/auth/v1/verify [code=false] -> localhost:3000/auth/callback [code=true] -> localhost:3000/reset-password [code=false]; final hash \"\"; verifier cookie present before=true | real recovery email received in the personal test inbox; its link opened in the requesting browser -> /reset-password, \"Choose a new password\" form shown=true | set matching 22-character password -> /dashboard | after logout: old password -> /error; new password -> /dashboard",
+      "time": "2026-11-29T18:31:37.857Z"
+    },
+    {
+      "id": "#86",
+      "name": "AT-AUTH-RESET-02 part 2: valid recovery session rejects bad input; used link rejected",
+      "status": "PASS",
+      "details": "in the valid recovery session: 7-character password -> \"Password must be at least 8 characters. / \"; mismatched confirmation -> \"Passwords do not match.\" shown=true; password unchanged after both (old still works)=true | re-opening the already-used recovery link -> /forgot-password?error=expired, password form=false",
+      "time": "2026-11-29T18:31:37.859Z"
+    }
+  ],
+  "fixture": {
+    "seeker-b": {
+      "user_id": "5867eaa9-b4a8-411b-80b6-04916dfdc694",
+      "role": "job_seeker"
+    },
+    "recruiter-1": {
+      "user_id": "b1ef52b4-52b4-4a06-942f-270c04b6bdd7",
+      "role": "recruiter"
+    },
+    "recruiter-2": {
+      "user_id": "5cf67c0a-b6cb-4e8e-bf5b-e01435f444a9",
+      "role": "recruiter"
+    },
+    "seeker-a": {
+      "user_id": "1fb3ef3e-82d7-4871-8772-5ad92e9023e5",
+      "role": "job_seeker",
+      "email": "personal test inbox (plus-addressed, redacted)"
+    },
+    "seeker-a-resumes-us04-01": [
+      {
+        "id": "7e6ab87d-13ee-451a-8de1-be1aa887b011",
+        "file_name": "qa-s4-207-second.pdf"
+      },
+      {
+        "id": "3f40612e-829c-4bda-b183-66115380dafd",
+        "file_name": "qa-s4-207-third.pdf"
+      },
+      {
+        "id": "a8f576cd-1425-4e74-a3a2-f7f42fd42496",
+        "file_name": "qa-s4-207-resume.docx"
+      }
+    ],
+    "seeker-a-resume-us04-02": {
+      "id": "fea126e2-10b8-4f3b-a7a5-e36d67e54272"
+    },
+    "recruiter-1-job": {
+      "id": "52c90bf4-3689-48c5-b650-931d50c1059e",
+      "title": "QA-S4-207 Resume Access"
+    },
+    "seeker-a-application": {
+      "id": "09f95a2c-747b-4f74-834f-746724fb1183",
+      "job_id": "52c90bf4-3689-48c5-b650-931d50c1059e",
+      "resume_id": "7e6ab87d-13ee-451a-8de1-be1aa887b011"
+    }
+  }
+}
