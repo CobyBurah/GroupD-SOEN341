@@ -128,7 +128,7 @@ Sunday November 29th, 2026
 
 **AI Tool and conversation:**
 
-- Tool: Claude (claude.ai, SOEN 341 project)
+- Tool: Claude
 
 - Read the acceptance tests in the repository and listed which automated tests already covered each one
 - An order to run the tests (create and edit, applications, filters, archive and restore, then delete last), the expected result for each step and a sample job posting to use
@@ -181,9 +181,7 @@ Verification tracking: #210.
 
 **Reflection:**
 
-- Breaking each test into steps with an expected result made the verification organized
-  and helped me understand what each acceptance test checks. Running the tests myself mattered,
-  because the AI's bug prediction was wrong.
+- Breaking each test into steps with an expected result made the verification organized. Running the tests myself mattered, because the AI's bug prediction was wrong.
 
 **Responsible Person:**
 
