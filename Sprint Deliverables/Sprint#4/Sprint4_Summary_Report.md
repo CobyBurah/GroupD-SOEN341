@@ -34,7 +34,7 @@ Live AI testing found recruiter-mode feedback invoked the model before failing a
 | Coby Burah | Review protection, Auth configuration and live account/profile/resume verification. |
 | Eldar Sadeghi | Live notification verification, repository organization and this summary report. |
 | Nour Belkacemi | Search fixes and search/analytics verification. |
-| Sabrina Marsillo | Recruiter verification; earlier deadline work and meeting-minutes responsibility. |
+| Sabrina Marsillo | Recruiter verification; and meeting-minutes responsibility. |
 | Parsa Morshedlou | App icon, workplan, live application verification, demo materials and personal records. |
 
 ## Close-out before submission
