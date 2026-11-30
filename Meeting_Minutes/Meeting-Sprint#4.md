@@ -30,7 +30,7 @@ finalized and tested by the end of Sprint 4. We then assigned the Sprint 4 tasks
 | Action Item | Responsible | Deadline | Status |
 |-------------|-------------|----------|--------|
 | AI job matching (US-21) and AI validation | Noah | November 29 | not started |
-| CI and security maintenance | Noah | November 30 | not started |
+| CI and security maintenance | Noah | November 29 | not started |
 | Application deadline fix (#195) | Noah | November 29 | not started |
 | Pull request reviews | Noah | November 29 | not started |
 | Review protection on main (#193) | Coby | November 29 | not started |
