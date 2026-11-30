@@ -1,6 +1,6 @@
 # Meeting #1 - Sprint 4
 
-November 24th 2026 (5:30-6:15)
+November 19th 2026 (5:30-6:15)
 
 ## Attendees:
 | Member | Present |
