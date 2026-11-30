@@ -229,7 +229,16 @@ async function handleApplications(req, res, url) {
   }
   res.end(JSON.stringify(output))
 }
-
+// Seeds an application with a chosen status and date, for recruiter filter tests (AT-US19).
+export function seedApplication({ job_id, user_id = seekerId, status = 'Applied', created_at = new Date().toISOString(), name = 'cv.pdf' }) {
+  const path = `${user_id}/${randomUUID()}.pdf`
+  storedFiles.set(path, { bytes: Buffer.from(`%PDF-1.4\n% ${name}\n%%EOF\n`), type: 'application/pdf' })
+  const row = { id: randomUUID(), job_id, user_id, resume_id: null, submitted_resume_name: name, submitted_resume_path: path,
+    resume_snapshot_is_legacy: false, status, created_at, history: [{ status, changed_at: created_at }] }
+  applications.push(row)
+  return row
+}
+export const OTHER_SEEKER_ID = otherSeeker.id
 export async function startPreview({ paginateJobs = false, notificationSeed = [] } = {}) {
   jobs = []; resumes = []; resumeSeq = 0; favourites = []; applications = []; notifications = structuredClone(notificationSeed); storedFiles.clear()
   server = createServer(async (req, res) => {
@@ -264,8 +273,10 @@ export async function startPreview({ paginateJobs = false, notificationSeed = []
       const user = requestUser(req)
       // Recruiters list applicants with id=in.(...): answer with the seeker's profile.
       if (url.searchParams.get('id')?.startsWith('in.')) {
-        return res.end(JSON.stringify(url.searchParams.get('id').includes(seekerId) ? [{ id: seekerId, full_name: 'Demo Job Seeker', headline: '', location: '' }] : []))
-      }
+        const ids = url.searchParams.get('id').slice(4, -1).split(',')
+        const named = [{ id: seekerId, full_name: 'Demo Job Seeker', headline: '', location: '' }, { id: otherSeeker.id, full_name: 'Other Job Seeker', headline: 'Data analyst', location: 'Laval, QC' }]
+        return res.end(JSON.stringify(named.filter(profile => ids.includes(profile.id)))) 
+           }
       const isSeeker = [seekerId, otherSeeker.id].includes(user.id)
       const role = isSeeker ? 'job_seeker' : 'recruiter'
       return res.end(JSON.stringify({ id: user.id, role, roles: [role], full_name: isSeeker ? 'Demo Job Seeker' : 'Demo Recruiter', headline: '', location: '', bio: '' }))
@@ -381,3 +392,5 @@ if (process.argv.includes('--serve')) {
   console.log('Sign in with recruiter@example.test or jobseeker@example.test and any password. Uses synthetic local data only.')
   process.on('SIGTERM', async () => { await preview.close(); process.exit(0) })
 }
+
+
